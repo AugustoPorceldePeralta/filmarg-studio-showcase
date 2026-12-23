@@ -2,7 +2,7 @@
 
 > Edición de video analógico y masterización de audio en vivo directamente en el navegador (**WebGL** + **Web Audio API**).
 
-🔗 **Demo online:** [Abrir Filmarg Studio](https://vercel.app)
+🔗 **Demo online:** [Abrir Filmarg Studio](https://filmarg-studio.vercel.app/)
 
 ## 🎯 Qué hace
 * **Video en tiempo real (WebGL):** Grano orgánico, *halation*, looks de época (16mm, 70s, VHS) y formato cine `2.39:1`.
@@ -19,8 +19,6 @@
 ```
 
 ## 📸 Capturas
-![Pantalla principal](./docs/captura-principal.png)
-![Modal PRO](./docs/captura-pro.png)
 
 ## 🔒 Código y Contacto
-El motor completo se aloja en un **repositorio privado** por tratarse de un producto comercial. Para demos técnicas bajo NDA, escribime por [LinkedIn](https://linkedin.com) o a `csrpordeper@gmail.com`.
+El motor completo se aloja en un **repositorio privado** por tratarse de un producto comercial. Para demos técnicas bajo NDA, escribime por [LinkedIn](https://www.linkedin.com/in/c%C3%A9sar-augusto-porcel-de-peralta/) o a `csrpordeper@gmail.com`.
