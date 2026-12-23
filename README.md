@@ -19,6 +19,11 @@
 ```
 
 ## 📸 Capturas
+![Editor principal de Filmarg Studio](./docs/film-studio1.png)
+![Efectos de cine en tiempo real](./docs/film-studio2.png)
+![Modal de planes y suscripción PRO](./docs/film-studio4.png)
+![Reproductor y rack de audio](./docs/film-studio8.png)
+
 
 ## 🔒 Código y Contacto
 El motor completo se aloja en un **repositorio privado** por tratarse de un producto comercial. Para demos técnicas bajo NDA, escribime por [LinkedIn](https://www.linkedin.com/in/c%C3%A9sar-augusto-porcel-de-peralta/) o a `csrpordeper@gmail.com`.
